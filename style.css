@@ -1,0 +1,137 @@
+/* Reset and Body */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+  color: #333;
+}
+
+/* Quiz Container */
+.quiz-container {
+  perspective: 1200px;
+  text-align: center;
+  width: 90%;
+  max-width: 500px;
+}
+
+/* Screens */
+.screen {
+  display: none;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.active-screen {
+  display: block;
+  opacity: 1;
+}
+
+/* Titles */
+.title, .score-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #fff;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+}
+
+/* Buttons */
+.btn, .option-btn, .quiz-btn {
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  padding: 15px 25px;
+  margin: 10px 0;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.2), -5px -5px 15px rgba(255,255,255,0.1);
+}
+
+.btn {
+  background: linear-gradient(145deg, #ff758c, #ff7eb3);
+  color: #fff;
+  font-weight: bold;
+}
+
+.btn:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 8px 8px 20px rgba(0,0,0,0.3), -8px -8px 20px rgba(255,255,255,0.1);
+}
+
+.quiz-btn {
+  background: linear-gradient(145deg, #43cea2, #185a9d);
+  color: #fff;
+  width: 80%;
+}
+
+/* Question Card */
+.question-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 10px 10px 30px rgba(0,0,0,0.2);
+  transform-style: preserve-3d;
+  transition: transform 0.5s;
+}
+
+.question-card:hover {
+  transform: rotateY(5deg) rotateX(3deg);
+}
+
+/* Question Text */
+#question {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Options */
+.options {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.option-btn {
+  width: 100%;
+  max-width: 300px;
+  background: linear-gradient(145deg, #f0f0f0, #dcdcdc);
+  color: #333;
+}
+
+.option-btn:hover {
+  transform: scale(1.05);
+}
+
+.option-btn.correct {
+  background-color: #4caf50 !important;
+  color: #fff;
+}
+
+.option-btn.wrong {
+  background-color: #f44336 !important;
+  color: #fff;
+}
+
+/* Progress */
+.progress {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Score Screen */
+.score-count {
+  font-size: 2rem;
+  margin: 20px 0;
+  color: #fff;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.2);
+}
